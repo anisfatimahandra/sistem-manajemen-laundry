@@ -1,21 +1,15 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.mycompany.laundry;
 
-/**
- *
- * @author Lenovo
- */
 public abstract class Pelanggan {
-
     protected String nama;
     protected String noTelepon;
+    private final KartuLaundry kartu;
 
     public Pelanggan(String nama, String noTelepon) {
         this.nama = nama;
         this.noTelepon = noTelepon;
+        // Composition: kartu dibuat dan dimiliki oleh objek pelanggan.
+        this.kartu = new KartuLaundry(noTelepon);
     }
 
     public abstract String getJenisPelanggan();
@@ -24,5 +18,8 @@ public abstract class Pelanggan {
         System.out.println("Nama       : " + nama);
         System.out.println("No Telepon : " + noTelepon);
         System.out.println("Jenis      : " + getJenisPelanggan());
+        kartu.tampilkanKartu();
     }
+
+    public String getNama() { return nama; }
 }
