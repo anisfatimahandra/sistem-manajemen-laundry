@@ -25,4 +25,5 @@ public abstract class Pelanggan implements Serializable {
     }
 
     public String getNama() { return nama; }
+    public String getNoTelepon() { return noTelepon; }
 }
