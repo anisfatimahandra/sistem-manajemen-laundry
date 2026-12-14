@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package com.mycompany.laundry;
+package com.mycompany.laundry.model;
 
 /**
  *
@@ -11,7 +11,6 @@ package com.mycompany.laundry;
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
-import javax.swing.JOptionPane;
 public class LaundryExpress extends LaundryApp {
 
     private double biayaExpress;

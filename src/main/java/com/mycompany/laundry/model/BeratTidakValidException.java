@@ -1,4 +1,4 @@
-package com.mycompany.laundry;
+package com.mycompany.laundry.model;
 
 /** Exception khusus ketika berat cucian tidak memenuhi ketentuan. */
 public class BeratTidakValidException extends Exception {

@@ -1,4 +1,4 @@
-package com.mycompany.laundry;
+package com.mycompany.laundry.model;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -79,14 +79,7 @@ public class LaundryApp extends Pelanggan implements Layanan, Transaksi {
     }
 
 
-    /**
-     * Materi OOPper11:
-     * 1. Menyimpan dan membaca rincian transaksi melalui file teks.
-     * 2. Serialization untuk menyimpan objek transaksi.
-     * 3. Deserialization untuk membaca kembali objek transaksi.
-     *
-     * File dibuat di folder utama project (folder yang berisi pom.xml).
-     */
+    
     public void prosesFile() {
         String namaFileTeks = "data_transaksi.txt";
         String namaFileObjek = "transaksi_laundry.ser";

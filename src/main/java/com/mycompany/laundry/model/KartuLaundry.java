@@ -1,4 +1,4 @@
-package com.mycompany.laundry;
+package com.mycompany.laundry.model;
 
 import java.io.Serializable;
 
