@@ -1,6 +1,9 @@
 package com.mycompany.laundry;
 
-public abstract class Pelanggan {
+import java.io.Serializable;
+
+public abstract class Pelanggan implements Serializable {
+    private static final long serialVersionUID = 1L;
     protected String nama;
     protected String noTelepon;
     private final KartuLaundry kartu;

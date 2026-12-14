@@ -79,6 +79,9 @@ public class Laundry {
             pembayaran.prosesPembayaran(total);
             JOptionPane.showMessageDialog(null, "Pembayaran berhasil!");
 
+            // OOPper11: simpan/baca file teks dan objek transaksi.
+            pesanan.prosesFile();
+
             // ArrayList: menyimpan daftar transaksi laundry.
             ArrayList<LaundryApp> daftarTransaksi = new ArrayList<>();
             daftarTransaksi.add(pesanan);

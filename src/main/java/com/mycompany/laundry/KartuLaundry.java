@@ -1,7 +1,10 @@
 package com.mycompany.laundry;
 
+import java.io.Serializable;
+
 /** Komponen kartu yang dimiliki oleh satu objek Pelanggan (composition). */
-public class KartuLaundry {
+public class KartuLaundry implements Serializable {
+    private static final long serialVersionUID = 1L;
     private final String nomorKartu;
 
     public KartuLaundry(String nomorKartu) {

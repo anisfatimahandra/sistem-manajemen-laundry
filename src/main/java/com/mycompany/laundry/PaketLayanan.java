@@ -1,7 +1,10 @@
 package com.mycompany.laundry;
 
+import java.io.Serializable;
+
 /** Objek paket dibuat terpisah dan dapat digunakan oleh transaksi (aggregation). */
-public class PaketLayanan {
+public class PaketLayanan implements Serializable {
+    private static final long serialVersionUID = 1L;
     private final String nama;
     private final double hargaPerKg;
 
